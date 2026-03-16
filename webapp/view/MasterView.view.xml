@@ -1,0 +1,64 @@
+<mvc:View controllerName="com.demoproject.demo.controller.MasterView"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m"
+    xmlns:l="sap.ui.layout"
+    xmlns:core="sap.ui.core">
+    
+    <Page title="{i18n>appTitle}">
+
+    <l:VerticalLayout class="sapUiMediumMargin">
+
+        <Input width="300px"
+            placeholder="{i18n>name}"
+            value="{employeeDetails>/employeeDetails/1/employeeName}" />
+
+        
+        
+<ComboBox width="300px"
+          items="{employeeDetails>/cities}">
+    <core:Item key="{employeeDetails>key}" text="{employeeDetails>key}" />
+</ComboBox>
+        <Button text="Show Summary" press=".onF4Help" type="Emphasized"/>
+        
+        <Table id="tblEmployees" items="{employeeDetails>/employeeDetails}">
+        <headerToolbar>
+          <Toolbar>
+            <Title text="{i18n>empTable}"/>
+            <ToolbarSpacer/>
+            <!-- Type to filter by city -->
+            <SearchField width="220px"
+                         placeholder="Filter by city"
+                         liveChange=".onCitySearchLive"
+                         search=".onCitySearchSubmit"/>
+           
+          </Toolbar>
+        </headerToolbar>
+ 
+        <columns>
+          <Column><Text text="EmpID"/></Column>
+          <Column><Text text="EmpName"/></Column>
+          <Column><Text text="Salary"/></Column>
+          <Column><Text text="Dept"/></Column>
+          <Column><Text text="City"/></Column>
+          <Column><Text text="DOJ"/></Column>
+        </columns>
+ 
+        <items>
+          <ColumnListItem>
+            <Text text="{employeeDetails>employeeID}"/>
+            <Text text="{employeeDetails>employeeName}" />
+            <ObjectStatus
+                            text="{ path: 'employeeDetails>salary', formatter: '.formatter.formatSalaryText' }"
+                            state="{ path: 'employeeDetails>salary', formatter: '.formatter.formatSalaryState' }" />
+            <Text text="{employeeDetails>department}" />
+            <Text text="{employeeDetails>city}" />
+            <Text text="{employeeDetails>dateOfJoining}" />
+          </ColumnListItem>
+        </items>
+      </Table>
+ 
+
+    </l:VerticalLayout>
+</Page>
+
+</mvc:View>

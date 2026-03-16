@@ -1,0 +1,41 @@
+<!-- <core:FragmentDefinition xmlns="sap.m" xmlns:core="sap.ui.core">
+
+    <Dialog
+        id="idSubmitDialog"
+        title="Employee Details">
+
+        <VBox class="sapUiMediumMargin">
+            
+            <Text text="Employee Summary:" />
+            
+            <Text text="{ path: 'employeeDetails>employeeDetails/employeeName' }" />
+            <Text text="{ path: 'employeeDetails>employeeDetails/city' }" />
+            <Text text="{ path: 'employeeDetails>employeeDetails/department' }" />
+            <Text text="{ path: 'employeeDetails>employeeDetails/salary' }" />
+            <Text text="{ 
+                path: 'employeeDetails>employeeDetails/dateOfJoining', 
+                formatter: '.formatter.formatDate' 
+            }" />
+
+        </VBox>
+
+        <beginButton>
+            <Button text="Close" press=".onCloseDialog" />
+        </beginButton>
+
+    </Dialog>
+
+</core:FragmentDefinition> -->
+<core:FragmentDefinition xmlns:core="sap.ui.core" xmlns="sap.m">
+  <SelectDialog
+    title="suppliers"
+    items="{FragModel>/newSupp}"
+    search="onSearchSupp"
+    liveChange="onLiveChangeSupp" 
+    >
+    <items>
+      <StandardListItem
+        title="{FragModel>department}"/>
+    </items>
+  </SelectDialog>
+</core:FragmentDefinition>

@@ -1,0 +1,142 @@
+{
+    "employeeDetails":[
+  {
+    "employeeID": "EMP001",
+    "employeeName": "Arjun Mehta",
+    "salary": 65000,
+    "department": "Engineering",
+    "city": "Bangalore",
+    "dateOfJoining": "2021-03-15"
+  },
+  {
+    "employeeID": "EMP002",
+    "employeeName": "Priya Nair",
+    "salary": 72000,
+    "department": "Finance",
+    "city": "Mumbai",
+    "dateOfJoining": "2020-11-01"
+  },
+  {
+    "employeeID": "EMP003",
+    "employeeName": "Rohit Sharma",
+    "salary": 58000,
+    "department": "Marketing",
+    "city": "Delhi",
+    "dateOfJoining": "2022-06-10"
+  },
+  {
+    "employeeID": "EMP004",
+    "employeeName": "Sneha Rao",
+    "salary": 54000,
+    "department": "Human Resources",
+    "city": "Chennai",
+    "dateOfJoining": "2019-09-25"
+  },
+  {
+    "employeeID": "EMP005",
+    "employeeName": "Karan Gupta",
+    "salary": 80000,
+    "department": "Engineering",
+    "city": "Pune",
+    "dateOfJoining": "2018-01-12"
+  },
+  {
+    "employeeID": "EMP006",
+    "employeeName": "Meera Iyer",
+    "salary": 62000,
+    "department": "Sales",
+    "city": "Hyderabad",
+    "dateOfJoining": "2023-04-03"
+  },
+  {
+    "employeeID": "EMP007",
+    "employeeName": "Vikas Singh",
+    "salary": 75000,
+    "department": "Product",
+    "city": "Bangalore",
+    "dateOfJoining": "2021-07-19"
+  },
+  {
+    "employeeID": "EMP008",
+    "employeeName": "Ananya Bose",
+    "salary": 67000,
+    "department": "Engineering",
+    "city": "Kolkata",
+    "dateOfJoining": "2020-02-20"
+  },
+  {
+    "employeeID": "EMP009",
+    "employeeName": "Sanjay Patel",
+    "salary": 56000,
+    "department": "Customer Support",
+    "city": "Ahmedabad",
+    "dateOfJoining": "2017-12-05"
+  },
+  {
+    "employeeID": "EMP010",
+    "employeeName": "Ritika Malhotra",
+    "salary": 90000,
+    "department": "Finance",
+    "city": "Gurgaon",
+    "dateOfJoining": "2016-08-18"
+  },
+  {
+    "employeeID": "EMP011",
+    "employeeName": "Aditya Verma",
+    "salary": 68000,
+    "department": "Data Science",
+    "city": "Noida",
+    "dateOfJoining": "2022-01-10"
+  },
+  {
+    "employeeID": "EMP012",
+    "employeeName": "Nisha Kulkarni",
+    "salary": 52000,
+    "department": "Administration",
+    "city": "Nagpur",
+    "dateOfJoining": "2019-05-30"
+  },
+  {
+    "employeeID": "EMP013",
+    "employeeName": "Harish Kumar",
+    "salary": 61000,
+    "department": "IT Support",
+    "city": "Bangalore",
+    "dateOfJoining": "2020-10-17"
+  },
+  {
+    "employeeID": "EMP014",
+    "employeeName": "Shalini Menon",
+    "salary": 78000,
+    "department": "Engineering",
+    "city": "Kochi",
+    "dateOfJoining": "2018-03-22"
+  },
+  {
+    "employeeID": "EMP015",
+    "employeeName": "Rohan Desai",
+    "salary": 59000,
+    "department": "Operations",
+    "city": "Surat",
+    "dateOfJoining": "2021-12-08"
+  }
+],
+
+"cities": [
+    { "key": "Bangalore" },
+    { "key": "Mumbai" },
+    { "key": "Delhi" },
+    { "key": "Chennai" },
+    { "key": "Pune" },
+    { "key": "Hyderabad" },
+    { "key": "Kolkata" },
+    { "key": "Ahmedabad" },
+    { "key": "Gurgaon" },
+    { "key": "Noida" },
+    { "key": "Nagpur" },
+    { "key": "Kochi" },
+    { "key": "Surat" }
+  ]
+
+}
+ 
